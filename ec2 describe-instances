@@ -1,0 +1,43 @@
+{
+    "CommandInvocations": [
+        {
+            "CommandId": "68bee18d-f6e8-45e3-80a2-143c75ca12d1",
+            "InstanceId": "i-07b629bcf783ff174",
+            "InstanceName": "ip-172-31-19-46.ec2.internal",
+            "Comment": "",
+            "DocumentName": "AWS-RunShellScript",
+            "DocumentVersion": "$DEFAULT",
+            "RequestedDateTime": "2026-04-19T16:28:15.132000-07:00",
+            "Status": "Success",
+            "StatusDetails": "Success",
+            "StandardOutputUrl": "",
+            "StandardErrorUrl": "",
+            "CommandPlugins": [
+                {
+                    "Name": "aws:runShellScript",
+                    "Status": "Success",
+                    "StatusDetails": "Success",
+                    "ResponseCode": 0,
+                    "ResponseStartDateTime": "2026-04-19T16:28:15.427000-07:00",
+                    "ResponseFinishDateTime": "2026-04-19T16:29:23.079000-07:00",
+                    "Output": "Loaded plugins: extras_suggestions, langpacks, priorities, update-motd\nResolving Dependencies\n--> Running transaction check\n---> Package PyYAML.x86_64 0:3.10-11.amzn2.0.2 will be updated\n---> Package PyYAML.x86_64 0:3.10-11.amzn2.0.3 will be an update\n---> Package acpid.x86_64 0:2.0.19-9.amzn2.0.1 will be updated\n---> Package acpid.x86_64 0:2.0.19-9.amzn2.0.2 will be an update\n---> Package amazon-linux-extras.noarch 0:2.0.1-1.amzn2 will be updated\n---> Package amazon-linux-extras.noarch 0:2.0.3-1.amzn2 will be an update\n---> Package amazon-linux-extras-yum-plugin.noarch 0:2.0.1-1.amzn2 will be updated\n---> Package amazon-linux-extras-yum-plugin.noarch 0:2.0.3-1.amzn2 will be an update\n---> Package aws-cfn-bootstrap.noarch 0:2.0-10.amzn2 will be updated\n---> Package aws-cfn-bootstrap.noarch 0:2.0-38.amzn2 will be an update\n---> Package awscli.noarch 0:1.18.147-1.amzn2.0.1 will be updated\n---> Package awscli.noarch 0:1.18.147-1.amzn2.0.2 will be an update\n---> Package binutils.x86_64 0:2.29.1-31.amzn2 will be updated\n---> Package binutils.x86_64 0:2.29.1-31.amzn2.0.2 will be an update\n---> Package boost-date-time.x86_64 0:1.53.0-27.amzn2.0.5 will be updated\n---> Package boost-date-time.x86_64 0:1.53.0-27.amzn2.0.7 will be an update\n---> Package boost-system.x86_64 0:1.53.0-27.amzn2.0.5 will be updated\n---> Package boost-system.x86_64 0:1.53.0-27.amzn2.0.7 will be an update\n---> Package boost-thread.x86_64 0:1.53.0-27.amzn2.0.5 will be updated\n---> Package boost-thread.x86_64 0:1.53.0-27.amzn2.0.7 will be an update\n---> Package chrony.x86_64 0:4.0-3.amzn2.0.2 will be u\n---Output truncated---\n----------ERROR-------\nExisting lock /var/run/yum.pid: another copy is running as pid 6369.\nAnother app is currently holding the yum lock; waiting for it to exit...\n  The other application is: yum\n    Memory : 115 M RSS (335 MB VSZ)\n    Started: Sun Apr 19 23:29:03 2026 - 00:02 ago\n    State  : Running, pid: 6369\nAnother app is currently holding the yum lock; waiting for it to exit...\n  The other application is: yum\n    Memory : 222 M RSS (442 MB VSZ)\n    Started: Sun Apr 19 23:29:03 2026 - 00:04 ago\n    State  : Running, pid: 6369\nAnother app is currently holding the yum lock; waiting for it to exit...\n  The other application is: yum\n    Memory : 241 M RSS (462 MB VSZ)\n    Started: Sun Apr 19 23:29:03 2026 - 00:06 ago\n    State  : Running, pid: 6369\nCreated symlink from /etc/systemd/system/multi-user.target.wants/docker.service to /usr/lib/systemd/system/docker.service.\n",
+                    "StandardOutputUrl": "",
+                    "StandardErrorUrl": "",
+                    "OutputS3Region": "us-east-1",
+                    "OutputS3BucketName": "",
+                    "OutputS3KeyPrefix": ""
+                }
+            ],
+            "ServiceRole": "",
+            "NotificationConfig": {
+                "NotificationArn": "",
+                "NotificationEvents": [],
+                "NotificationType": ""
+            },
+            "CloudWatchOutputConfig": {
+                "CloudWatchLogGroupName": "",
+                "CloudWatchOutputEnabled": false
+            }
+        }
+    ]
+}
